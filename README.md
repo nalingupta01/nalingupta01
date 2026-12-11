@@ -3,9 +3,7 @@
 
 ## 💫 About Me
 🔭 Building scalable full-stack web applications and intelligent AI/ML systems<br>
-🎓 B.Tech Computer Engineering @ NMIMS Indore (2027)<br>
-💼 Former Full Stack Developer Intern @ Softpeers Technologies<br>
-🚀 Technical Head @ Turing, leading workshops, hackathons and tech events<br>
+🎓 B.Tech Computer Engineering <br>
 🌱 Currently exploring Generative AI and AWS cloud<br>
 👯 Open to collaborating on web development and machine learning projects
 
